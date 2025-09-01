@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-01T12:49:14 IST" name="Default suite" finished-at="2025-09-01T12:49:22 IST" duration-ms="8456">
+    <groups>
+    </groups>
+    <test started-at="2025-09-01T12:49:14 IST" name="Default test" finished-at="2025-09-01T12:49:22 IST" duration-ms="8456">
+      <class name="CID.CICD.testfortest">
+        <test-method signature="emo()[pri:0, instance:CID.CICD.testfortest@6025e1b6]" started-at="2025-09-01T12:49:14 IST" name="emo" finished-at="2025-09-01T12:49:22 IST" duration-ms="8342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emo -->
+      </class> <!-- CID.CICD.testfortest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
